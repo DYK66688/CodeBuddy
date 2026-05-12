@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+.genie/
+.cloudstudio
+*.log
+.DS_Store
